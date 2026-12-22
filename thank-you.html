@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank you | Move with Bodhi</title>
+  <meta name="robots" content="noindex" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sage: #7A9E7E;
+      --sage-light: #C5D9C7;
+      --dusk: #2C2A26;
+      --gold: #C4963A;
+      --earth: #8B6B4A;
+      --white: #FFFFFF;
+      --display: 'Cormorant Garamond', Georgia, serif;
+      --body: 'Jost', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--dusk);
+      color: var(--white);
+      font-family: var(--body);
+      font-weight: 300;
+      text-align: center;
+      padding: 2rem;
+    }
+    main { max-width: 560px; }
+    .label {
+      color: var(--sage-light);
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      margin: 0 0 1rem;
+    }
+    h1 {
+      font-family: var(--display);
+      font-weight: 300;
+      font-size: clamp(2.4rem, 6vw, 3.4rem);
+      line-height: 1.1;
+      margin: 0;
+    }
+    h1 em { color: var(--gold); }
+    .divider { width: 48px; height: 1px; background: var(--sage); margin: 1.5rem auto; }
+    p { color: rgba(255,255,255,0.7); font-size: 1.05rem; line-height: 1.7; margin: 0 0 1rem; }
+    a.button {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.9rem 2rem;
+      background: var(--sage);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      transition: background 0.2s;
+    }
+    a.button:hover { background: var(--earth); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label">Move with Bodhi</p>
+    <h1>Thank you for <em>joining</em></h1>
+    <div class="divider"></div>
+    <p>You're on the list. I'm so glad you're here.</p>
+    <p>Once a month you'll get a short letter with a seasonal practice, the class schedule, and news about events like Dharma Dive.</p>
+    <p>Until then, try a long exhale: breathe in for four, out for eight, five times.</p>
+    <a class="button" href="/">Back to the website</a>
+  </main>
+</body>
+</html>
